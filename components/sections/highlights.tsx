@@ -32,7 +32,7 @@ function renderParagraph(text: string) {
 
 export function Highlights() {
   return (
-    <section className="mx-auto max-w-5xl px-4 pb-16">
+    <section className="mx-auto max-w-5xl px-4 py-16">
       <Accordion className="grid gap-6 sm:grid-cols-2 sm:auto-rows-fr sm:items-stretch sm:has-[[aria-expanded=true]]:auto-rows-auto sm:has-[[aria-expanded=true]]:items-start">
         {highlights.map((highlight) => (
           <Card key={highlight.id}>

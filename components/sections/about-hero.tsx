@@ -11,7 +11,7 @@ export function AboutHero() {
   return (
     <section
       id="about"
-      className="mx-auto grid max-w-5xl gap-10 px-4 py-24 md:grid-cols-2 md:items-center md:gap-16"
+      className="mx-auto grid max-w-5xl gap-10 px-4 pt-24 pb-16 md:grid-cols-2 md:items-center md:gap-16"
     >
       <div>
         <p className="text-sm font-medium tracking-widest text-primary uppercase">
