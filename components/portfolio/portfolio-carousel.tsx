@@ -18,7 +18,9 @@ type PortfolioItem = {
 
 export function PortfolioCarousel({ items }: { items: PortfolioItem[] }) {
   return (
-    <Carousel opts={{ align: "start", loop: true }} className="px-1">
+    // loop только когда работ больше, чем видно одновременно (3 на десктопе):
+    // с зацикливанием 1–2 слайдов Embla некорректно прокручивает
+    <Carousel opts={{ align: "start", loop: items.length > 3 }} className="px-1">
       <CarouselContent>
         {items.map((item) => (
           <CarouselItem key={item.id} className="sm:basis-1/2 md:basis-1/3">

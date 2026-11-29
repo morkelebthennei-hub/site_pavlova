@@ -3,67 +3,78 @@
     "id": "harley-quinn",
     "title": "Харли Квинн",
     "description": "Витражное панно в стиле комикс-разворота — динамичная сцена с фирменной эксцентричной подачей персонажа.",
-    "image": "/images/portfolio/harley-quinn.jpg"
+    "image": "/images/portfolio/harley-quinn.jpg",
+    "category": "batman"
   },
   {
     "id": "edward-scissorhands",
     "title": "Эдвард Руки-ножницы",
     "description": "Витражный портрет с фирменным бледным гримом и лезвиями-пальцами — дань уважения культовому образу.",
-    "image": "/images/portfolio/edward-scissorhands.jpg"
+    "image": "/images/portfolio/edward-scissorhands.jpg",
+    "category": "burton"
   },
   {
     "id": "joker-bat-signal",
     "title": "Джокер и бэт-сигнал",
     "description": "Композиция на фоне ночного города и жёлтого прожекторного луча — драматичный витражный нуар.",
-    "image": "/images/portfolio/joker-bat-signal.jpg"
+    "image": "/images/portfolio/joker-bat-signal.jpg",
+    "category": "batman"
   },
   {
     "id": "pumpkin-duet",
     "title": "Тыквоголовый дуэт",
     "description": "Авторская готическая композиция — две тыквоголовые фигуры в тёмной эстетике, чёрно-белая графика с акцентом крови.",
-    "image": "/images/portfolio/pumpkin-duet.jpg"
+    "image": "/images/portfolio/pumpkin-duet.jpg",
+    "category": "author"
   },
   {
     "id": "joker-portrait",
     "title": "Джокер. Портрет",
     "description": "Крупный витражный портрет — контраст мертвенно-белого лица, зелёных волос и глубокого пурпура костюма.",
     "image": "/images/portfolio/joker-portrait.jpg",
-    "video": "/images/portfolio/joker-portrait-reveal.mov"
+    "video": "/images/portfolio/joker-portrait-reveal.mov",
+    "category": "batman"
   },
   {
     "id": "joker-blade",
     "title": "Джокер. Клинок",
     "description": "Крупный план с лезвием у лица — резкий контраст зелёного и кроваво-красного в витражном стекле.",
-    "image": "/images/portfolio/joker-blade.jpg"
+    "image": "/images/portfolio/joker-blade.jpg",
+    "category": "batman"
   },
   {
     "id": "batman-guardian",
     "title": "Бэтмен",
     "description": "Полнофигурная витражная композиция на фоне лунного диска — глубокие тона и графичный силуэт.",
-    "image": "/images/portfolio/batman-guardian.jpg"
+    "image": "/images/portfolio/batman-guardian.jpg",
+    "category": "batman"
   },
   {
     "id": "batman-joker-duo",
     "title": "Бэтмен и Джокер",
     "description": "Дуэльная сцена культовых противников — витражная интерпретация в стиле комикс-нуара.",
-    "image": "/images/portfolio/batman-joker-duo.jpg"
+    "image": "/images/portfolio/batman-joker-duo.jpg",
+    "category": "batman"
   },
   {
     "id": "venom",
     "title": "Веном",
     "description": "Экспрессивный витражный портрет с фактурной паутинной подложкой — плотные чёрные грани и хищный оскал.",
-    "image": "/images/portfolio/venom.jpg"
+    "image": "/images/portfolio/venom.jpg",
+    "category": "marvel"
   },
   {
     "id": "beetlejuice-lydia",
     "title": "Битлджус и Лидия",
     "description": "Парный витражный портрет культовых героев на фоне лунного неба — узнаваемая эксцентричная эстетика.",
-    "image": "/images/portfolio/beetlejuice-lydia.jpg"
+    "image": "/images/portfolio/beetlejuice-lydia.jpg",
+    "category": "burton"
   },
   {
     "id": "silver-muse",
     "title": "Серебряная муза",
     "description": "Авторский стилизованный женский образ с объёмными серебристыми волосами — мягкая, но контрастная витражная графика.",
-    "image": "/images/portfolio/silver-muse.jpg"
+    "image": "/images/portfolio/silver-muse.jpg",
+    "category": "burton"
   }
 ]

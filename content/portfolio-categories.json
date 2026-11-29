@@ -1,0 +1,22 @@
+[
+  {
+    "id": "all",
+    "label": "Все работы"
+  },
+  {
+    "id": "batman",
+    "label": "Вселенная Бэтмена"
+  },
+  {
+    "id": "marvel",
+    "label": "Marvel"
+  },
+  {
+    "id": "burton",
+    "label": "Тим Бёртон"
+  },
+  {
+    "id": "author",
+    "label": "Авторские работы"
+  }
+]
