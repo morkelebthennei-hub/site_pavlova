@@ -1,6 +1,7 @@
 "use client"
 
 import Image from "next/image"
+import Link from "next/link"
 import { Dialog as DialogPrimitive } from "@base-ui/react/dialog"
 
 import {
@@ -78,6 +79,12 @@ export function PortfolioCard({ item }: { item: PortfolioItem }) {
               />
             )}
           </DialogClose>
+          <Link
+            href={`/interior?work=${item.id}`}
+            className="absolute bottom-5 left-1/2 z-10 -translate-x-1/2 rounded-full border border-border bg-background/85 px-4 py-2 text-sm font-medium whitespace-nowrap backdrop-blur-sm transition-colors hover:bg-background"
+          >
+            В интерьере →
+          </Link>
         </DialogPrimitive.Popup>
       </DialogPortal>
     </Dialog>
