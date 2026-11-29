@@ -1,0 +1,38 @@
+[
+  {
+    "id": "living",
+    "label": "Гостиная",
+    "image": "/images/interiors/living.jpg",
+    "cx": 0.5,
+    "cy": 0.29,
+    "maxW": 0.4,
+    "maxH": 0.48
+  },
+  {
+    "id": "office",
+    "label": "Кабинет",
+    "image": "/images/interiors/office.jpg",
+    "cx": 0.52,
+    "cy": 0.37,
+    "maxW": 0.38,
+    "maxH": 0.64
+  },
+  {
+    "id": "bedroom",
+    "label": "Спальня",
+    "image": "/images/interiors/bedroom.jpg",
+    "cx": 0.5,
+    "cy": 0.25,
+    "maxW": 0.44,
+    "maxH": 0.42
+  },
+  {
+    "id": "hallway",
+    "label": "Прихожая",
+    "image": "/images/interiors/hallway.jpg",
+    "cx": 0.5,
+    "cy": 0.37,
+    "maxW": 0.36,
+    "maxH": 0.6
+  }
+]
