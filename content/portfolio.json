@@ -20,14 +20,20 @@
     "id": "joker-bat-signal",
     "title": "Джокер и бэт-сигнал",
     "description": "Композиция на фоне ночного города и жёлтого прожекторного луча — драматичный витражный нуар.",
-    "image": "/images/portfolio/joker-bat-signal.jpg",
+    "image": "/images/portfolio/joker-bat-signal-main.jpg",
+    "variants": [
+      "/images/portfolio/joker-bat-signal.jpg"
+    ],
     "category": "batman"
   },
   {
     "id": "pumpkin-duet",
     "title": "Тыквоголовый дуэт",
     "description": "Авторская готическая композиция — две тыквоголовые фигуры в тёмной эстетике, чёрно-белая графика с акцентом крови.",
-    "image": "/images/portfolio/pumpkin-duet.jpg",
+    "image": "/images/portfolio/pumpkin-duet-main.jpg",
+    "variants": [
+      "/images/portfolio/pumpkin-duet.jpg"
+    ],
     "category": "author"
   },
   {
@@ -52,14 +58,20 @@
     "id": "batman-guardian",
     "title": "Бэтмен",
     "description": "Полнофигурная витражная композиция на фоне лунного диска — глубокие тона и графичный силуэт.",
-    "image": "/images/portfolio/batman-guardian.jpg",
+    "image": "/images/portfolio/batman-guardian-main.jpg",
+    "variants": [
+      "/images/portfolio/batman-guardian.jpg"
+    ],
     "category": "batman"
   },
   {
     "id": "batman-joker-duo",
     "title": "Бэтмен и Джокер",
     "description": "Дуэльная сцена культовых противников — витражная интерпретация в стиле комикс-нуара.",
-    "image": "/images/portfolio/batman-joker-duo.jpg",
+    "image": "/images/portfolio/batman-joker-duo-main.jpg",
+    "variants": [
+      "/images/portfolio/batman-joker-duo.jpg"
+    ],
     "category": "batman"
   },
   {
@@ -82,5 +94,26 @@
     "description": "Авторский стилизованный женский образ с объёмными серебристыми волосами — мягкая, но контрастная витражная графика.",
     "image": "/images/portfolio/silver-muse.jpg",
     "category": "burton"
+  },
+  {
+    "id": "joker-tv",
+    "title": "Джокер ТВ",
+    "description": "Джокер в кадре ретро-телеэкрана — монохромная графика с единственным алым акцентом фирменной улыбки.",
+    "image": "/images/portfolio/joker-tv.jpg",
+    "category": "batman"
+  },
+  {
+    "id": "harley-bat",
+    "title": "Харли с битой",
+    "description": "Дерзкий витражный портрет Харли с битой за плечом — огненный фон и взгляд с вызовом.",
+    "image": "/images/portfolio/harley-bat.jpg",
+    "category": "batman"
+  },
+  {
+    "id": "harley-path",
+    "title": "Путь Харли",
+    "description": "Портрет Харли на сиреневом сверкающем фоне — дерзость и мягкость в одном образе, золотые акценты украшений.",
+    "image": "/images/portfolio/harley-path.jpg",
+    "category": "batman"
   }
 ]
