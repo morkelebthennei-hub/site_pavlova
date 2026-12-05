@@ -3,7 +3,10 @@
     "id": "harley-quinn",
     "title": "Харли Квинн",
     "description": "Витражное панно в стиле комикс-разворота — динамичная сцена с фирменной эксцентричной подачей персонажа.",
-    "image": "/images/portfolio/harley-quinn.jpg",
+    "image": "/images/portfolio/harley-quinn-main.jpg",
+    "variants": [
+      "/images/portfolio/harley-quinn.jpg"
+    ],
     "category": "batman"
   },
   {
